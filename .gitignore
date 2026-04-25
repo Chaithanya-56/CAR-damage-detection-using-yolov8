@@ -1,0 +1,8 @@
+*.rar
+*.zip
+dataset/
+data/
+runs/
+uploads/
+*.pt
+*.mp4s

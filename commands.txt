@@ -1,0 +1,8 @@
+open anaconda prompt
+1)conda activate chaithanya
+2) cd "path of our app.py"
+3)python app.py
+
+login credentials
+username :admin
+password :admin
